@@ -1,0 +1,29 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "WebDemo", "WebDemo", "{25557F94-74FB-D921-67E2-1BC458979405}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebDemoApp", "WebDemo\WebDemoApp\WebDemoApp.csproj", "{CAF559B1-3FCF-A628-72D0-5E8A561952C9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CAF559B1-3FCF-A628-72D0-5E8A561952C9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CAF559B1-3FCF-A628-72D0-5E8A561952C9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CAF559B1-3FCF-A628-72D0-5E8A561952C9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CAF559B1-3FCF-A628-72D0-5E8A561952C9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{CAF559B1-3FCF-A628-72D0-5E8A561952C9} = {25557F94-74FB-D921-67E2-1BC458979405}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {07D4184A-EC27-48B4-A081-C9A7A45B9414}
+	EndGlobalSection
+EndGlobal
